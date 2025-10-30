@@ -1,0 +1,657 @@
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-1": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Website_Banner.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Website_Mobile_Banner.jpg",
+            "subheading": "",
+            "title": "",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 960,
+            "button_1_text": "",
+            "button_1_link": "shopify:\/\/collections\/all-products",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#1b1b1b",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 0,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": ""
+          }
+        },
+        "image_GCp7rp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/homepage-IMG_0383_0e9f942a-1447-4a29-80b1-254fa91ac4ab.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/homepage-IMG_0383-mobile.jpg",
+            "subheading": "summer refresh",
+            "title": "a cozier, more beautiful summer home",
+            "mobile_text_position": "place-self-end-start text-start",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 800,
+            "button_1_text": "shop now",
+            "button_1_link": "shopify:\/\/collections\/home-living",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "rgba(0,0,0,0)",
+            "background_opacity": 5,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "slide-1",
+        "image_GCp7rp"
+      ],
+      "settings": {
+        "allow_transparent_header": false,
+        "show_next_section_button": true,
+        "media_size": "auto",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "logo_slider_BimDPn": {
+      "type": "logo-slider",
+      "blocks": {
+        "logo_b3dWfd": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Harper_s_Bazaar_Logo_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/harpers-bazaar",
+            "my-height": 22
+          }
+        },
+        "logo_VfMVqR": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/2560px-VOGUE_LOGO_1_2.png",
+            "logo-url": "",
+            "my-height": 22
+          }
+        },
+        "logo_CmVwJV": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/ELLE_Magazine_Logo_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/elle-decor-5",
+            "my-height": 25
+          }
+        },
+        "logo_7HHjTC": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Luxe2020_logo_V2_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/departures",
+            "my-height": 27
+          }
+        },
+        "logo_mNMBQN": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/forbes-logo-transparent-free-png_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/forbes",
+            "my-height": 20
+          }
+        },
+        "logo_9ckmxV": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/architectural-digest-logo-538DC9D214-seeklogo_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/architectural-digest-7",
+            "my-height": 26
+          }
+        },
+        "logo_H7pnzp": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Town-and-Country-logo_copy_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/town-country",
+            "my-height": 18
+          }
+        },
+        "logo_dxwwiG": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/House_Beautiful_2011_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/house-beautiful-5",
+            "my-height": 22
+          }
+        },
+        "logo_4KcGnQ": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/InStyle_1_2.png",
+            "logo-url": "https:\/\/aliciaadamsalpaca.com\/blogs\/news\/instyle-4",
+            "my-height": 18
+          }
+        },
+        "logo_iPjxfA": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/WSJ_Logo_1_2.png",
+            "logo-url": "",
+            "my-height": 18
+          }
+        }
+      },
+      "block_order": [
+        "logo_b3dWfd",
+        "logo_VfMVqR",
+        "logo_CmVwJV",
+        "logo_7HHjTC",
+        "logo_mNMBQN",
+        "logo_9ckmxV",
+        "logo_H7pnzp",
+        "logo_dxwwiG",
+        "logo_4KcGnQ",
+        "logo_iPjxfA"
+      ],
+      "settings": {
+        "heading": "",
+        "smooth_speed": 40,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "padding_right": 0,
+        "logos_gap": 35,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_left_mobile": 0,
+        "padding_right_mobile": 0,
+        "logos_gap_mobile": 35
+      }
+    },
+    "video_3EXWFy": {
+      "type": "video",
+      "blocks": {
+        "play_XdXQQJ": {
+          "type": "play",
+          "disabled": true,
+          "settings": {
+            "icon_color": "#ffffff"
+          }
+        },
+        "heading_L6XyER": {
+          "type": "heading",
+          "settings": {
+            "text": "SAVE $100 on orders of $500 or more",
+            "heading_tag": "h4"
+          }
+        },
+        "heading_9ekrNC": {
+          "type": "heading",
+          "settings": {
+            "text": "Use Code: TREE100",
+            "heading_tag": "h5"
+          }
+        },
+        "heading_TXJFpn": {
+          "type": "heading",
+          "settings": {
+            "text": "Valid 4\/21 - 4\/24",
+            "heading_tag": "h6"
+          }
+        }
+      },
+      "block_order": [
+        "play_XdXQQJ",
+        "heading_L6XyER",
+        "heading_9ekrNC",
+        "heading_TXJFpn"
+      ],
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "show_controls": false,
+        "video_size": "sm",
+        "video": "shopify:\/\/files\/videos\/fg aerial edited.mp4",
+        "external_video_url": "",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30,
+        "css_class": "sustainably-luxurious"
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "decorative-throws",
+            "image": "shopify:\/\/shop_images\/home-IMG_2929.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "Throws",
+            "title": "",
+            "button_text": "Shop now",
+            "button_link": "shopify:\/\/collections\/decorative-throws",
+            "button_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "shop-women",
+            "image": "shopify:\/\/shop_images\/home-AW209-01-04-Hacienda_Cardigan-Ivory-Taupe-Model-Lifestyle_54.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "women",
+            "title": "",
+            "button_text": "shop now",
+            "button_link": "shopify:\/\/collections\/shop-women",
+            "button_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
+        "collection_mYQHV7": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "home-living-premium-alpaca-bedding-shop",
+            "image": "shopify:\/\/shop_images\/home-IMG_7604.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "bedding",
+            "title": "",
+            "button_text": "shop now",
+            "button_link": "shopify:\/\/collections\/home-living-premium-alpaca-bedding-shop",
+            "button_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
+        "collection_f68CC9": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "shop-men",
+            "image": "shopify:\/\/shop_images\/home-AM209-102-Verbier_Zip_Up-Light_Taupe-Model-Lifestyle_15.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "Men",
+            "title": "",
+            "button_text": "shop now",
+            "button_link": "shopify:\/\/collections\/shop-men",
+            "button_style": "solid",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "collection-2",
+        "collection_mYQHV7",
+        "collection_f68CC9"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "separate_section_with_border": false,
+        "image_size": "auto",
+        "show_text_outside": false,
+        "space_items": true,
+        "stack_collections": true,
+        "collections_per_row_mobile": "1",
+        "collections_per_row_desktop": 4,
+        "subheading": "Life is better with alpaca",
+        "title": "",
+        "content": "<p>alicia adams alpaca is a farm-based family-owned business. Our brand is deeply rooted in farm and family life, and our products tell this story proudly. Our products are individually crafted by artisans in our South American factories.<\/p>",
+        "css_class": "home-categories"
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "featured-products",
+            "products_count": 4,
+            "title": "Big Sur Collection",
+            "link_url": "shopify:\/\/collections\/featured-products",
+            "link_text": "View all"
+          }
+        }
+      },
+      "block_order": [
+        "collection-1"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "separate_section_with_border": false,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 0.5,
+        "vertical_spacing_factor": 0.5,
+        "subheading": "EXPLORE OUR NEW",
+        "css_class": "home-best-sellers"
+      }
+    },
+    "countdown_i6dYbn": {
+      "type": "countdown",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-e058939e-a797-422a-91e5-b134cf5df307",
+        "separate_section_with_border": true,
+        "image": "shopify:\/\/shop_images\/ac-as146-10-berlin_scarf-cognac-wood.jpg",
+        "image_size": "auto",
+        "subheading": "limited time only!",
+        "title": "Get a free berlin scarf with every purchase over $400",
+        "content": "<p>Add your favorite Berlin Scarf to your bag with your $400+ order.<br\/><br\/><a href=\"\/products\/berlin-scarf\" title=\"Berlin Scarf\">SHOP NOW<\/a><\/p>",
+        "button_link": "shopify:\/\/products\/berlin-scarf",
+        "button_text": "",
+        "expiration_date": "2025-02-14",
+        "expiration_behavior": "leave",
+        "timer_position": "end",
+        "animate_number": true,
+        "flip_background": "#f5f4ef",
+        "flip_background_opacity": 50,
+        "flip_text_color": "#1c1c1c",
+        "overlay_color": "#000000",
+        "overlay_opacity": 40,
+        "css_class": "save-offer"
+      }
+    },
+    "image_with_text_overlay_8LqMtX": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_hr788C": {
+          "type": "heading",
+          "settings": {
+            "text": "SUSTAINABLY LUXURIOUS HOME DÉCOR & APPAREL",
+            "heading_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hr788C"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-e058939e-a797-422a-91e5-b134cf5df307",
+        "image_size": "auto",
+        "image": "shopify:\/\/shop_images\/sustainably.jpg",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": true,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "css_class": "sustainably-luxurious"
+      }
+    },
+    "video_AUyUqV": {
+      "type": "video",
+      "blocks": {
+        "play_Pdj8rV": {
+          "type": "play",
+          "disabled": true,
+          "settings": {
+            "icon_color": "#ffffff"
+          }
+        },
+        "heading_7ywjan": {
+          "type": "heading",
+          "settings": {
+            "text": "SUSTAINABLY LUXURIOUS HOME DÉCOR & APPAREL",
+            "heading_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "play_Pdj8rV",
+        "heading_7ywjan"
+      ],
+      "settings": {
+        "autoplay": true,
+        "show_controls": false,
+        "video_size": "sm",
+        "video": "shopify:\/\/files\/videos\/Untitled.mov",
+        "external_video_url": "",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30,
+        "css_class": "sustainably-luxurious"
+      }
+    },
+    "shop-the-look": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look-1": {
+          "type": "look",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IMG_1740.jpg",
+            "hot_spots_background": "#ffffff",
+            "product_1": "hacienda-cardigan",
+            "product_1_horizontal_position": 23,
+            "product_1_vertical_position": 70,
+            "product_2": "crew-neck-sweater",
+            "product_2_horizontal_position": 31,
+            "product_2_vertical_position": 49,
+            "product_3": "verbier-zip-up-for-men",
+            "product_3_horizontal_position": 61,
+            "product_3_vertical_position": 49,
+            "product_4": "",
+            "product_4_horizontal_position": 19,
+            "product_4_vertical_position": 46
+          }
+        }
+      },
+      "block_order": [
+        "look-1"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "subheading": "Explore curated pairings",
+        "title": "",
+        "content": "<p>shop the look<\/p>",
+        "popover_title": "Shop the look",
+        "css_class": "explore-pairing"
+      }
+    },
+    "image-with-text-scroll": {
+      "type": "images-with-text-scroll",
+      "blocks": {
+        "item-1": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vicuna.jpg",
+            "subheading": "Rare fiber",
+            "title": "Vicuna",
+            "content": "<p>We are explorers, dreamers and makers. We travel the world in search of stories and transform them into beautifully designed and culturally inspired skincare.We take you all over the world, from tropical islands to the icy coast of British Columbia, from Asia to South America and North Africa.<\/p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "solid"
+          }
+        },
+        "image_with_text_3WB9He": {
+          "type": "image_with_text",
+          "settings": {
+            "subheading": "Warm hat",
+            "title": "Butana",
+            "content": "<p>We are explorers, dreamers and makers. We travel the world in search of stories and transform them into beautifully designed and culturally inspired skincare.We take you all over the world, from tropical islands to the icy coast of British Columbia, from Asia to South America and North Africa.<\/p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "solid"
+          }
+        },
+        "image_with_text_AcPBMN": {
+          "type": "image_with_text",
+          "settings": {
+            "subheading": "Cap with shoul",
+            "title": "Tujana",
+            "content": "<p>We are explorers, dreamers and makers. We travel the world in search of stories and transform them into beautifully designed and culturally inspired skincare.We take you all over the world, from tropical islands to the icy coast of British Columbia, from Asia to South America and North Africa.<\/p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "item-1",
+        "image_with_text_3WB9He",
+        "image_with_text_AcPBMN"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "background_image": "shopify:\/\/shop_images\/vicuna_banner.jpg",
+        "image_position": "start",
+        "text_alignment": "center",
+        "heading_tag": "h4",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "css_class": "home-scroll-section"
+      }
+    },
+    "multiple-media-with-text": {
+      "type": "multiple-media-with-text",
+      "blocks": {
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/why_alpaca.jpg",
+            "rotation": 0
+          }
+        },
+        "image-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/alpaca.jpg",
+            "rotation": 0
+          }
+        }
+      },
+      "block_order": [
+        "image-1",
+        "image-2"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "reveal_on_scroll": true,
+        "separate_section_with_border": true,
+        "media_position_desktop": "after_text",
+        "media_position_mobile": "before_text",
+        "media_layout": "overlap",
+        "media_alignment": "center",
+        "media_alignment_offset": 0,
+        "media_mobile_alignment_offset": 0,
+        "text_alignment": "center",
+        "subheading": "",
+        "title": "why alpaca?",
+        "content": "<p>alicia adams alpaca is a farm-based family-owned business. Our brand is deeply rooted in farm and family life, and our products tell this story proudly.<\/p>",
+        "button_1_text": "Learn more",
+        "button_1_link": "shopify:\/\/pages\/about",
+        "button_1_style": "outline",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_style": "solid",
+        "css_class": "why-alpaca"
+      }
+    },
+    "image_with_text_cGmMCB": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_8jzRgg": {
+          "type": "subheading",
+          "settings": {
+            "text": "Eyebrow"
+          }
+        },
+        "heading_DGJNqn": {
+          "type": "heading",
+          "settings": {
+            "text": "Lorem ipsum dolor",
+            "heading_tag": "h5"
+          }
+        },
+        "richtext_YiPdKX": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>We are explorers, dreamers and makers. We travel the world in search of stories and transform them into beautifully designed and culturally inspired skincare.We take you all over the world, from tropical islands to the icy coast of British Columbia, from Asia to South America and North Africa.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_8jzRgg",
+        "heading_DGJNqn",
+        "richtext_YiPdKX"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-3",
+        "separate_section_with_border": false,
+        "image": "shopify:\/\/shop_images\/about_company.jpg",
+        "text_alignment": "center",
+        "reveal_on_scroll": true,
+        "image_position": "start",
+        "content_width": "sm",
+        "remove_vertical_spacing": false,
+        "css_class": "about-company"
+      }
+    },
+    "custom_liquid_EcNrQJ": {
+      "type": "custom-liquid",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<p>follow us<\/p>\n<h2 class=\"h4\">@aliciaadamsalpaca<\/h2>\n<script src=\"\/\/foursixty.com\/media\/scripts\/fs.slider.v2.5.js\" data-feed-id=\"alicia-adams-alpaca_1\" data-theme=\"slider_v2_5\" data-cell-size=\"20%\"><\/script>\n<style>.fs-has-links::after { padding:8px 12px;border:2px solid #ffffff;color:#ffffff;content:\"SHOP IT\"; } .fs-has-links:hover:after { background-color:#ffffff;color:rgba(0,0,0,0.325); } .fs-wrapper { height:auto; } .fs-slider_v2_5  .fs-entry-container { height:0 !important;width:20%!important;padding-top:20%!important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Times New Roman, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-slider-next-button, .fs-slider-prev-button { opacity:1; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.325);margin:10px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-slider_v2_5 .fs-wrapper div.fs-timeline-entry { margin:1px; } <\/style>",
+        "text_alignment": "center",
+        "css_class": "insta-feeds"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "logo_slider_BimDPn",
+    "video_3EXWFy",
+    "collection-list",
+    "featured-collections",
+    "countdown_i6dYbn",
+    "image_with_text_overlay_8LqMtX",
+    "video_AUyUqV",
+    "shop-the-look",
+    "image-with-text-scroll",
+    "multiple-media-with-text",
+    "image_with_text_cGmMCB",
+    "custom_liquid_EcNrQJ"
+  ]
+}

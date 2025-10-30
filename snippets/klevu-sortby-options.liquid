@@ -1,0 +1,79 @@
+<script type="text/javascript">
+window._klvReady = window._klvReady || [];
+window._klvReady.push(function () {
+klevu({
+	theme: {
+      setTemplates: [
+		 {
+		  scope: "landing,catnav", 
+		  selector: "#myCustom_klevuLandingTemplateSortBy",
+		  name: "sortBy"
+		 }
+		],
+	  setHelpers: {
+        "landing,catnav": {
+            myCustomSortBy: function(dataLocal) {
+              /* sets the selected option to the display */
+
+              var selectedText = "";
+
+              var klevuStorage = klevu.getSetting(klevu.settings, "settings.storage");
+              switch (klevuStorage.sort.getElement(dataLocal) == dataLocal ? "RELEVANCE" : klevuStorage.sort.getElement(dataLocal)) {
+                case "RELEVANCE":
+                    selectedText = "RELEVANCE";
+                    break;
+                case "PRICE_ASC":
+                    selectedText = "Price: Low to high";
+                    break;
+                case "PRICE_DESC":
+                    selectedText = "Price: High to low";
+                    break;
+                case "NAME_ASC":
+                    selectedText = "Name: A to Z";
+                    break;
+                case "NAME_DESC":
+                    selectedText = "Name: Z to A";
+                    break;
+                case "NEW_ARRIVAL_DESC":
+                    selectedText = "Newest to Oldest";
+                    break;
+                case "NEW_ARRIVAL_ASC":
+                    selectedText = "Oldest to Newest";
+                    break;
+                case "RATING_ASC":
+                    selectedText = "Rating Low to High";
+                    break;
+                case "RATING_DESC":
+                    selectedText = "Rating High to Low";
+                    break;
+                default:
+                    selectedText = "RELEVANCE";
+              }
+              return selectedText;
+          }
+        }
+      }
+	}
+});
+});
+</script>
+
+
+<script type="template/klevu" id="myCustom_klevuLandingTemplateSortBy">
+  <div class="kuDropdown kuDropSortBy" role="listbox">
+    <div class="kuDropdownLabel">
+      <%=helper.translate("Sort by : ")%><%=helper.myCustomSortBy(dataLocal)%>
+    </div>
+    <div class="kuDropdownOptions">
+      <div class="kuDropOption kuSort" data-value="RELEVANCE" role="option">RELEVANCE</div>
+      <div class="kuDropOption kuSort" data-value="PRICE_ASC" role="option">Price: Low to high</div>
+      <div class="kuDropOption kuSort" data-value="PRICE_DESC" role="option">Price: High to low</div>
+      <div class="kuDropOption kuSort" data-value="NAME_ASC" role="option">Name: A to Z</div>
+      <div class="kuDropOption kuSort" data-value="NAME_DESC" role="option">Name: Z to A</div>
+      <div class="kuDropOption kuSort" data-value="NEW_ARRIVAL_DESC" role="option">Newest to Oldest</div>
+      <div class="kuDropOption kuSort" data-value="NEW_ARRIVAL_ASC" role="option">Oldest to Newest</div>
+      <div class="kuDropOption kuSort" data-value="RATING_ASC" role="option">Rating Low to High</div>
+      <div class="kuDropOption kuSort" data-value="RATING_DESC" role="option">Rating High to Low</div>
+  </div>
+ </div>
+</script>

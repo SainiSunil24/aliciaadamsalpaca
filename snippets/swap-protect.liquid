@@ -1,0 +1,114 @@
+{% # theme-check-disable %}
+
+{% comment %}
+  Implementation Notes:
+  - Initial Implementation - Jonny (05/02/2025)
+  - Added '<div data-swapprotecttarget></div>' to 'sections/cart-drawer.liquid', ln.74 - Jonny (05/02/2025)
+  - Added '<div data-swapprotecttarget></div>' to 'sections/main-cart.liquid', ln.92 - Jonny (05/02/2025)
+  - Re-Implementation - Jonny (26/02/2025)
+  - Added '<div data-swapprotecttarget></div>' to 'sections/cart-drawer.liquid', ln.74 - Jonny (26/02/2025)
+  - Added '<div data-swapprotecttarget></div>' to 'sections/main-cart.liquid', ln.92 - Jonny (26/02/2025)
+{% endcomment %}
+
+{% unless request.path contains '/pages/pink-collection' or '/blogs/blog/perfect-presents-for-every-person-on-your-list'%}
+  {% assign swap-protect-product = 'swap-protect' %}
+  {% assign swap-protect-showUsp = 'false' %}
+
+  {% if all_products[swap-protect-product].available != blank %}
+
+   <script type="text/json" data-swap-language="en">
+     {
+       "add":"<input type=\"checkbox\" class=\"swap-toggle\"></input>",
+       "remove":"<input type=\"checkbox\" class=\"swap-toggle\" checked></input>"
+     }
+   </script>
+
+   <script src="https://cdn.weareshift.agency/insure.js"
+       data-insure-moneyformat="{{ shop.money_format }}"
+       data-insure-producthandle="{{ swap-protect-product }}"
+       {% if request.path != routes.cart_url %}data-insure-forcereload="false"{% endif %}
+       data-insure-forceinsure="true"
+       data-insure-limit="500000"
+       data-insure-addremove-inmain="true"
+       data-insure-display-usp="{{ swap-protect-showUsp }}"
+       defer="defer"
+       data-insure></script>
+   
+   <link rel="stylesheet" href="https://cdn.weareshift.agency/insure.css">
+
+   <script type="text/javascript">  
+ 
+     document.addEventListener('swapprotect:widget:defined', function(){
+       // Used to add the widget to the cart.
+       // Variable added as if the page show is triggered twice it does not multiply the widgets.
+       let protectWidgetLoaded = false;
+       window.addEventListener("pageshow", function(){
+           console.log('SWAP Protect: Theme triggered PAGE SHOW');
+           if(!protectWidgetLoaded) {
+             protectWidgetLoaded = true;
+             if(document.location.href.includes('/cart')) {
+               document.querySelector('.cart-recap [data-swapprotecttarget]').appendChild(document.createElement("swap-insurewidget"));
+             } else {
+               document.querySelector('.cart-drawer__footer [data-swapprotecttarget]').appendChild(document.createElement("swap-insurewidget"));
+             }
+           }
+       });
+       // When the widget requests a refresh, trigger the theme to do so.
+       SwapInsureWidget.prototype.refreshCart = async function(){
+         return new Promise(async (resolve) => {
+           if(document.location.href.includes('/cart')) {
+               this.forceReload();
+           } else {
+             document.documentElement.dispatchEvent(new CustomEvent('cart:refresh', {
+               bubbles: true
+             }));
+           }
+           resolve(true);
+         });
+       };
+       // Every time the cart is fetched, it wipes the entire thing and starts again, so we need to account for that.
+       document.querySelector('cart-drawer').addEventListener('cart-drawer:refreshed', function(){
+           console.log('SWAP Protect: CART FULLY REFRESHED, ADDING SWAP PROTECT');
+           let swapWidget = document.querySelector('.cart-drawer__footer [data-swapprotecttarget] swap-insurewidget');
+           if(swapWidget === null || swapWidget === undefined) {
+               document.querySelector('.cart-drawer__footer [data-swapprotecttarget]').appendChild(document.createElement("swap-insurewidget"));
+           }
+       });      
+     });
+   </script>
+ 
+   <style>
+ 
+     /* General Style Fixes */
+     :root {
+       --swap-togglesize: 2em;
+     }
+ 
+     swap-insurewidget {
+       margin-top: 1rem;
+     }
+ 
+     /* Hides the product */
+     .order-summary__body tr:has(* a[href*="{{ swap-protect-product }}"]),
+     .cart-drawer__items .line-item:has(* a[href*="{{ swap-protect-product }}"]) {
+       display:none;
+     }
+     
+     /* Toggle fixes */
+     .swap-toggle {
+       -webkit-appearance: none !important;
+       appearance: none !important;
+     }
+ 
+     .swap-widget-about-title {
+       display: flex;
+       align-items: center;
+     }
+ 
+     .swap-widget-about-title > span {
+       flex-grow: 1;
+     }
+     
+   </style>
+  {% endif %}
+{% endunless %}

@@ -1,0 +1,19 @@
+{% if section.settings.article_breadcrumb %}
+    {%- if request.page_type == 'article' -%}
+        <div class="breadcrumb-wrapper one-whole column">
+            <div class="breadcrumb-collection container {% unless section.settings.container_size == 'full' %}container--{{ section.settings.container_size }}{% endunless %} breadcrumb-collection--product">
+                <div class="breadcrumb_text text-xxxs">
+                    <a href="{{ routes.root_url }}" class="breadcrumb_link">{{ 'general.breadcrumb.home' | t }}</a>
+                    <span class="breadcrumb-divider">
+                        <svg width="10px" height="10px" style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polygon points="160,115.4 180.7,96 352,256 180.7,416 160,396.7 310.5,256 "/></svg>
+                    </span>
+                    <a href="{{ blog.last.url }}" class="breadcrumb_link">{{ blog.title }}</a>
+                    <span class="breadcrumb-divider">
+                        <svg width="10px" height="10px" style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polygon points="160,115.4 180.7,96 352,256 180.7,416 160,396.7 310.5,256 "/></svg>
+                    </span>
+                    <a href="{{ article.url }}" class="breadcrumb_link" aria-current="page">{{ article.title }}</a>
+                </div>
+            </div>
+        </div>
+    {% endif %}
+{%- endif -%}  
