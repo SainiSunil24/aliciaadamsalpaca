@@ -1,1 +1,337 @@
-{"sections":{"main":{"type":"main-product","blocks":{"vendor":{"type":"vendor","settings":{}},"title":{"type":"title","settings":{"heading_tag":"h5"}},"price":{"type":"price","settings":{"show_taxes_notice":false}},"stamped_reviews_star_rating_badge_Bxw899":{"type":"shopify:\/\/apps\/stamped-reviews\/blocks\/star-rating-badge\/a103faaf-2125-4b0e-89fa-de5149736723","settings":{"use_metafields":false,"sku_tagtype":"sku","is_featured_product":false,"featured_product_handle":""}},"payment_terms":{"type":"payment_terms","settings":{}},"separator":{"type":"separator","settings":{}},"variant_picker":{"type":"variant_picker","settings":{"hide_sold_out_variants":false,"selector_style":"block","swatch_selector_style":"swatch","variant_image_options":"","size_chart_page":""}},"description":{"type":"description","settings":{"collapse_content":false,"show_below_gallery":false}},"quantity_selector":{"type":"quantity_selector","settings":{}},"buy_buttons":{"type":"buy_buttons","settings":{"show_payment_button":true,"show_gift_card_recipient":true,"atc_button_background":"","atc_button_text_color":"","payment_button_background":"","payment_button_text_color":""}},"complementary_products":{"type":"complementary_products","settings":{"title":"Pairs well with","products_count":2,"show_below_gallery":true,"stack_products":false,"show_quick_buy":true}},"accordion_WJ7bhe":{"type":"accordion","disabled":true,"settings":{"show_below_gallery":true,"icon":"none","title":"Product Details","content":"<p><strong>Lorem Ipsum<\/strong> is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy  text ever since the 1500s, when an unknown printer took a galley of <br\/>type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.<\/p>","liquid":"","page":""}},"accordion_LQD7Cj":{"type":"accordion","settings":{"show_below_gallery":true,"icon":"none","title":"Shipping + Returns","content":"<p>We are unable to accept returns or exchanges for bedding and bath products. You can read more about our<a href=\"https:\/\/alicia-adams-alpaca.myshopify.com\/pages\/shipping-policy\" title=\"https:\/\/alicia-adams-alpaca.myshopify.com\/pages\/shipping-policy\"> Shipping and Returns policy here<\/a>.<\/p>","liquid":"","page":""}}},"block_order":["vendor","title","price","stamped_reviews_star_rating_badge_Bxw899","payment_terms","separator","variant_picker","description","quantity_selector","buy_buttons","complementary_products","accordion_WJ7bhe","accordion_LQD7Cj"],"settings":{"color_scheme":"","container_size":"lg","product_info_size":35,"product_breadcrumb":false,"show_sticky_add_to_cart":true,"center_basic_info":false,"desktop_media_layout":"carousel_thumbnails_left","desktop_media_grid_gap":24,"mobile_controls":"free_scroll","enable_media_autoplay":false,"enable_video_looping":true,"enable_image_zoom":true,"max_image_zoom_level":3}},"related-products":{"type":"related-products","settings":{"color_scheme":"","separate_section_with_border":true,"hide_product_information":false,"stack_products":false,"recommendations_count":10,"products_per_row_mobile":"2","products_per_row_desktop":4,"horizontal_spacing_factor":1,"vertical_spacing_factor":1,"subheading":"","title":"Related products","content":""}},"testimonials_jNhRy8":{"type":"testimonials","blocks":{"testimonial_4d9p7f":{"type":"testimonial","settings":{"content":"<p>I bought mine through the Today show promotion and wish I’d bought more than one at such a great price! The quality is high, it’s robustly heavy but with a soft texture, perfect for curling up in front of the TV. The color is rich. I guess I have to wait for another promotion to stay on budget but I love this one!<\/p>","logo_max_width":65,"logo_mobile_max_width":50,"author":"Leslie | Customer"}},"testimonial_WK3mq3":{"type":"testimonial","settings":{"content":"<p>The weight and texture of this product is absolutely unmatched - the quality of the craftsmanship and the packaging is wonderful. Buying another now.<\/p>","logo_max_width":65,"logo_mobile_max_width":50,"author":"Michael | Customer"}}},"block_order":["testimonial_4d9p7f","testimonial_WK3mq3"],"disabled":true,"settings":{"color_scheme":"","separate_section_with_border":false,"auto_rotate_between_testimonials":false,"cycle_speed":5,"font_size_factor":1,"subheading":"","title":"","content":""}},"faq_bbVbCy":{"type":"faq","blocks":{"question_GfJJ7F":{"type":"question","settings":{"question":"Where is the down sourced from?","answer":"<p>Down is the soft cluster beneath the feathers of waterfowl such as geese. Unlike flat feathers, down clusters resemble three-dimensional snowflakes, trapping warmth while remaining exceptionally lightweight. Scandia sources only premium down from mature geese in regions such as Hungary, Poland, northern Europe, and Siberia—areas renowned for producing the world’s finest clusters.<\/p>"}},"question_EUQ9FP":{"type":"question","settings":{"question":"What are the differences between comforter weights?","answer":"<p>Scandia comforters are available in four weights—Ultra-Light, Light, Medium, and Ultra—so you can choose the perfect level of warmth.<\/p><ul><li><strong>Ultra-Light<\/strong>: Comparable to a blanket, ideal for warm sleepers or climates.<\/li><li><strong>Light<\/strong>: Perfect for warmer climates, summer nights, or heated bedrooms.<\/li><li><strong>Medium<\/strong>: The most versatile, suited to most climates and year-round use.<\/li><li><strong>Ultra<\/strong>: Thick, fluffy, and best for cold climates or those who prefer minimal bedroom heat.<\/li><\/ul>"}},"question_L7jFMQ":{"type":"question","settings":{"question":"What are the differences between pillow densities?","answer":"<p>Scandia pillows are offered in Soft, Medium, and Firm densities to match your sleep style.<\/p><ul><li><strong>Soft<\/strong>: Best for stomach sleepers.<\/li><li><strong>Medium<\/strong>: Best for back sleepers.<\/li><li><strong>Firm<\/strong>: Best for side sleepers.<br\/> If you’re unsure, Medium is a reliable choice.<\/li><\/ul>"}},"question_Dp9DMW":{"type":"question","settings":{"question":"How long will my Scandia pillow or comforter last?","answer":"<p>With proper care, Scandia Down products are designed to be enjoyed for a lifetime. Each item is backed by the Scandia Down Limited Lifetime Warranty, your assurance of enduring quality.<\/p>"}},"question_HA9YGj":{"type":"question","settings":{"question":"How often should I clean my pillow or comforter?","answer":"<p>We recommend professional cleaning every 2–4 years, depending on household use. Always use a duvet cover or pillow protector and launder them regularly. Scandia Home offers specialized cleaning services to maintain the integrity of your products.<\/p>"}},"question_a3AACL":{"type":"question","settings":{"question":"What is fill power, and why does it matter?","answer":"<p>Fill power measures the loft—or “fluffiness”—of down clusters. The higher the fill power, the more warmth with less weight. While 500 is considered standard in the industry, Scandia offers only premium down ranging from 600 to nearly 900 fill power, placing it among the most luxurious in the world.<\/p>"}}},"block_order":["question_GfJJ7F","question_EUQ9FP","question_L7jFMQ","question_Dp9DMW","question_HA9YGj","question_a3AACL"],"settings":{"color_scheme":"","separate_section_with_border":false,"show_categories":false,"subheading":"","text":"Frequently Asked Questions","heading_tag":"h4","css_class":"product-faq"}},"1735005390e32f8e1d":{"type":"apps","blocks":{"stamped_reviews_main_widget_dU3mLy":{"type":"shopify:\/\/apps\/stamped-reviews\/blocks\/main-widget\/a103faaf-2125-4b0e-89fa-de5149736723","settings":{"animation":true,"tags_exclude":"","tags_include":"","search":"","linkify":true,"use_metafields":false,"sku_tagtype":"sku"}}},"block_order":["stamped_reviews_main_widget_dU3mLy"],"settings":{"color_scheme":"","separate_section_with_border":true,"remove_vertical_spacing":false,"remove_horizontal_spacing":false,"css_class":""}},"1734614674686fa2ab":{"type":"apps","blocks":{"kiwi_size_chart_recommender_kiwi_sizing_7EyE7j":{"type":"shopify:\/\/apps\/kiwi-size-chart-recommender\/blocks\/kiwiSizing\/b7369922-bf15-44ce-a121-a22a8fcbc4b0","settings":{"product":"{{product}}","waitForElementSelector":"","waitForElementDelay":5}}},"block_order":["kiwi_size_chart_recommender_kiwi_sizing_7EyE7j"],"disabled":true,"settings":{"color_scheme":"","separate_section_with_border":true,"remove_vertical_spacing":false,"remove_horizontal_spacing":false,"css_class":""}},"custom_liquid_tFcyqy":{"type":"custom-liquid","settings":{"color_scheme":"","separate_section_with_border":true,"remove_vertical_spacing":false,"remove_horizontal_spacing":false,"liquid":"<p>follow us<\/p>\n<h2 class=\"h4\">@aliciaadamsalpaca<\/h2>\n<script src=\"\/\/foursixty.com\/media\/scripts\/fs.slider.v2.5.js\" data-feed-id=\"alicia-adams-alpaca_1\" data-theme=\"slider_v2_5\" data-cell-size=\"20%\"><\/script>\n<style>.fs-has-links::after { padding:8px 12px;border:2px solid #ffffff;color:#ffffff;content:\"SHOP IT\"; } .fs-has-links:hover:after { background-color:#ffffff;color:rgba(0,0,0,0.325); } .fs-wrapper { height:auto; } .fs-slider_v2_5  .fs-entry-container { height:0 !important;width:20%!important;padding-top:20%!important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Times New Roman, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-slider-next-button, .fs-slider-prev-button { opacity:1; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.325);margin:10px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-slider_v2_5 .fs-wrapper div.fs-timeline-entry { margin:1px; } <\/style>","text_alignment":"center","css_class":"insta-feeds no-padding"}}},"order":["main","related-products","testimonials_jNhRy8","faq_bbVbCy","1735005390e32f8e1d","1734614674686fa2ab","custom_liquid_tFcyqy"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h5"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "stamped_reviews_star_rating_badge_Bxw899": {
+          "type": "shopify://apps/stamped-reviews/blocks/star-rating-badge/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "use_metafields": false,
+            "sku_tagtype": "sku",
+            "is_featured_product": false,
+            "featured_product_handle": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_style": "block",
+            "swatch_selector_style": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false,
+            "show_below_gallery": false
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "complementary_products": {
+          "type": "complementary_products",
+          "settings": {
+            "title": "Pairs well with",
+            "products_count": 2,
+            "show_below_gallery": true,
+            "stack_products": false,
+            "show_quick_buy": true
+          }
+        },
+        "accordion_WJ7bhe": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "show_below_gallery": true,
+            "icon": "none",
+            "title": "Product Details",
+            "content": "<p><strong>Lorem Ipsum</strong> is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy  text ever since the 1500s, when an unknown printer took a galley of <br/>type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>",
+            "liquid": "",
+            "page": ""
+          }
+        },
+        "accordion_LQD7Cj": {
+          "type": "accordion",
+          "settings": {
+            "show_below_gallery": true,
+            "icon": "none",
+            "title": "Shipping + Returns",
+            "content": "<p>We are unable to accept returns or exchanges for bedding and bath products. You can read more about our<a href=\"https://alicia-adams-alpaca.myshopify.com/pages/shipping-policy\" title=\"https://alicia-adams-alpaca.myshopify.com/pages/shipping-policy\"> Shipping and Returns policy here</a>.</p>",
+            "liquid": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "stamped_reviews_star_rating_badge_Bxw899",
+        "payment_terms",
+        "separator",
+        "variant_picker",
+        "description",
+        "quantity_selector",
+        "buy_buttons",
+        "complementary_products",
+        "accordion_WJ7bhe",
+        "accordion_LQD7Cj"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "container_size": "lg",
+        "product_info_size": 35,
+        "product_breadcrumb": false,
+        "show_sticky_add_to_cart": true,
+        "center_basic_info": false,
+        "desktop_media_layout": "carousel_thumbnails_left",
+        "desktop_media_grid_gap": 24,
+        "mobile_controls": "free_scroll",
+        "enable_media_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "hide_product_information": false,
+        "stack_products": false,
+        "recommendations_count": 10,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": "",
+        "title": "Related products",
+        "content": ""
+      }
+    },
+    "testimonials_jNhRy8": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_4d9p7f": {
+          "type": "testimonial",
+          "settings": {
+            "content": "<p>I bought mine through the Today show promotion and wish I’d bought more than one at such a great price! The quality is high, it’s robustly heavy but with a soft texture, perfect for curling up in front of the TV. The color is rich. I guess I have to wait for another promotion to stay on budget but I love this one!</p>",
+            "logo_max_width": 65,
+            "logo_mobile_max_width": 50,
+            "author": "Leslie | Customer"
+          }
+        },
+        "testimonial_WK3mq3": {
+          "type": "testimonial",
+          "settings": {
+            "content": "<p>The weight and texture of this product is absolutely unmatched - the quality of the craftsmanship and the packaging is wonderful. Buying another now.</p>",
+            "logo_max_width": 65,
+            "logo_mobile_max_width": 50,
+            "author": "Michael | Customer"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_4d9p7f",
+        "testimonial_WK3mq3"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "auto_rotate_between_testimonials": false,
+        "cycle_speed": 5,
+        "font_size_factor": 1,
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
+    "faq_bbVbCy": {
+      "type": "faq",
+      "blocks": {
+        "question_GfJJ7F": {
+          "type": "question",
+          "settings": {
+            "question": "Where is the down sourced from?",
+            "answer": "<p>Down is the soft cluster beneath the feathers of waterfowl such as geese. Unlike flat feathers, down clusters resemble three-dimensional snowflakes, trapping warmth while remaining exceptionally lightweight. Scandia sources only premium down from mature geese in regions such as Hungary, Poland, northern Europe, and Siberia—areas renowned for producing the world’s finest clusters.</p>"
+          }
+        },
+        "question_EUQ9FP": {
+          "type": "question",
+          "settings": {
+            "question": "What are the differences between comforter weights?",
+            "answer": "<p>Scandia comforters are available in four weights—Ultra-Light, Light, Medium, and Ultra—so you can choose the perfect level of warmth.</p><ul><li><strong>Ultra-Light</strong>: Comparable to a blanket, ideal for warm sleepers or climates.</li><li><strong>Light</strong>: Perfect for warmer climates, summer nights, or heated bedrooms.</li><li><strong>Medium</strong>: The most versatile, suited to most climates and year-round use.</li><li><strong>Ultra</strong>: Thick, fluffy, and best for cold climates or those who prefer minimal bedroom heat.</li></ul>"
+          }
+        },
+        "question_L7jFMQ": {
+          "type": "question",
+          "settings": {
+            "question": "What are the differences between pillow densities?",
+            "answer": "<p>Scandia pillows are offered in Soft, Medium, and Firm densities to match your sleep style.</p><ul><li><strong>Soft</strong>: Best for stomach sleepers.</li><li><strong>Medium</strong>: Best for back sleepers.</li><li><strong>Firm</strong>: Best for side sleepers.<br/> If you’re unsure, Medium is a reliable choice.</li></ul>"
+          }
+        },
+        "question_Dp9DMW": {
+          "type": "question",
+          "settings": {
+            "question": "How long will my Scandia pillow or comforter last?",
+            "answer": "<p>With proper care, Scandia Down products are designed to be enjoyed for a lifetime. Each item is backed by the Scandia Down Limited Lifetime Warranty, your assurance of enduring quality.</p>"
+          }
+        },
+        "question_HA9YGj": {
+          "type": "question",
+          "settings": {
+            "question": "How often should I clean my pillow or comforter?",
+            "answer": "<p>We recommend professional cleaning every 2–4 years, depending on household use. Always use a duvet cover or pillow protector and launder them regularly. Scandia Home offers specialized cleaning services to maintain the integrity of your products.</p>"
+          }
+        },
+        "question_a3AACL": {
+          "type": "question",
+          "settings": {
+            "question": "What is fill power, and why does it matter?",
+            "answer": "<p>Fill power measures the loft—or “fluffiness”—of down clusters. The higher the fill power, the more warmth with less weight. While 500 is considered standard in the industry, Scandia offers only premium down ranging from 600 to nearly 900 fill power, placing it among the most luxurious in the world.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_GfJJ7F",
+        "question_EUQ9FP",
+        "question_L7jFMQ",
+        "question_Dp9DMW",
+        "question_HA9YGj",
+        "question_a3AACL"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "show_categories": false,
+        "subheading": "",
+        "text": "Frequently Asked Questions",
+        "heading_tag": "h4",
+        "css_class": "product-faq"
+      }
+    },
+    "1735005390e32f8e1d": {
+      "type": "apps",
+      "blocks": {
+        "stamped_reviews_main_widget_dU3mLy": {
+          "type": "shopify://apps/stamped-reviews/blocks/main-widget/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": false,
+            "sku_tagtype": "sku"
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_dU3mLy"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "css_class": ""
+      }
+    },
+    "1734614674686fa2ab": {
+      "type": "apps",
+      "blocks": {
+        "kiwi_size_chart_recommender_kiwi_sizing_7EyE7j": {
+          "type": "shopify://apps/kiwi-size-chart-recommender/blocks/kiwiSizing/b7369922-bf15-44ce-a121-a22a8fcbc4b0",
+          "settings": {
+            "product": "{{product}}",
+            "waitForElementSelector": "",
+            "waitForElementDelay": 5
+          }
+        }
+      },
+      "block_order": [
+        "kiwi_size_chart_recommender_kiwi_sizing_7EyE7j"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "css_class": ""
+      }
+    },
+    "custom_liquid_tFcyqy": {
+      "type": "custom-liquid",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<p>follow us</p>\n<h2 class=\"h4\">@aliciaadamsalpaca</h2>\n<script type=\"load\" d-src=\"//foursixty.com/media/scripts/fs.slider.v2.5.js\" data-feed-id=\"alicia-adams-alpaca_1\" data-theme=\"slider_v2_5\" data-cell-size=\"20%\"></script>\n<style>.fs-has-links::after { padding:8px 12px;border:2px solid #ffffff;color:#ffffff;content:\"SHOP IT\"; } .fs-has-links:hover:after { background-color:#ffffff;color:rgba(0,0,0,0.325); } .fs-wrapper { height:auto; } .fs-slider_v2_5  .fs-entry-container { height:0 !important;width:20%!important;padding-top:20%!important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Times New Roman, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-slider-next-button, .fs-slider-prev-button { opacity:1; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.325);margin:10px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-slider_v2_5 .fs-wrapper div.fs-timeline-entry { margin:1px; } </style>",
+        "text_alignment": "center",
+        "css_class": "insta-feeds no-padding"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "testimonials_jNhRy8",
+    "faq_bbVbCy",
+    "1735005390e32f8e1d",
+    "1734614674686fa2ab",
+    "custom_liquid_tFcyqy"
+  ]
+}

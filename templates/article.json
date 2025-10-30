@@ -1,1 +1,59 @@
-{"sections":{"main":{"type":"main-article","settings":{"color_scheme":"","show_image":true,"enable_parallax":true,"image_size":"medium","content_width":"xs","show_date":true,"show_category":true,"show_author":true,"show_share_buttons":true,"show_sticky_bar":true,"toolbar_color_scheme":"scheme-e058939e-a797-422a-91e5-b134cf5df307"}},"prev-next-blog-posts":{"type":"prev-next-blog-posts","settings":{"color_scheme":"scheme-2","separate_section_with_border":false,"subheading":"","title":"Read more","heading_tag":"h4","show_category":true,"show_excerpt":true,"show_read_more":true}},"custom_liquid_LHxVzq":{"type":"custom-liquid","settings":{"color_scheme":"","separate_section_with_border":false,"remove_vertical_spacing":false,"remove_horizontal_spacing":false,"liquid":"<p>follow us<\/p>\n<h2 class=\"h4\">@aliciaadamsalpaca<\/h2>\n<script src=\"\/\/foursixty.com\/media\/scripts\/fs.slider.v2.5.js\" data-feed-id=\"alicia-adams-alpaca_1\" data-theme=\"slider_v2_5\" data-cell-size=\"20%\"><\/script>\n<style>.fs-has-links::after { padding:8px 12px;border:2px solid #ffffff;color:#ffffff;content:\"SHOP IT\"; } .fs-has-links:hover:after { background-color:#ffffff;color:rgba(0,0,0,0.325); } .fs-wrapper { height:auto; } .fs-slider_v2_5  .fs-entry-container { height:0 !important;width:20%!important;padding-top:20%!important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Times New Roman, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-slider-next-button, .fs-slider-prev-button { opacity:1; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.325);margin:10px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-slider_v2_5 .fs-wrapper div.fs-timeline-entry { margin:1px; } <\/style>","text_alignment":"center","css_class":"insta-feeds no-padding"}}},"order":["main","prev-next-blog-posts","custom_liquid_LHxVzq"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "settings": {
+        "color_scheme": "",
+        "show_image": true,
+        "enable_parallax": true,
+        "image_size": "medium",
+        "content_width": "xs",
+        "show_date": true,
+        "show_category": true,
+        "show_author": true,
+        "show_share_buttons": true,
+        "show_sticky_bar": true,
+        "toolbar_color_scheme": "scheme-e058939e-a797-422a-91e5-b134cf5df307"
+      }
+    },
+    "prev-next-blog-posts": {
+      "type": "prev-next-blog-posts",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": false,
+        "subheading": "",
+        "title": "Read more",
+        "heading_tag": "h4",
+        "show_category": true,
+        "show_excerpt": true,
+        "show_read_more": true
+      }
+    },
+    "custom_liquid_LHxVzq": {
+      "type": "custom-liquid",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<p>follow us</p>\n<h2 class=\"h4\">@aliciaadamsalpaca</h2>\n<script type=\"load\" d-src=\"//foursixty.com/media/scripts/fs.slider.v2.5.js\" data-feed-id=\"alicia-adams-alpaca_1\" data-theme=\"slider_v2_5\" data-cell-size=\"20%\"></script>\n<style>.fs-has-links::after { padding:8px 12px;border:2px solid #ffffff;color:#ffffff;content:\"SHOP IT\"; } .fs-has-links:hover:after { background-color:#ffffff;color:rgba(0,0,0,0.325); } .fs-wrapper { height:auto; } .fs-slider_v2_5  .fs-entry-container { height:0 !important;width:20%!important;padding-top:20%!important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Times New Roman, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-slider-next-button, .fs-slider-prev-button { opacity:1; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.325);margin:10px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-slider_v2_5 .fs-wrapper div.fs-timeline-entry { margin:1px; } </style>",
+        "text_alignment": "center",
+        "css_class": "insta-feeds no-padding"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "prev-next-blog-posts",
+    "custom_liquid_LHxVzq"
+  ]
+}

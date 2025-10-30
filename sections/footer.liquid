@@ -61,7 +61,7 @@
 
                       {%- if shop.features.follow_on_shop? and block.settings.enable_follow_on_shop -%}
                         <div class="follow-on-shop">
-                          {{- shop | login_button: action: 'follow' -}}
+                          {{- shop | login_button: action: 'follow' | replace: 'defer="defer" async type="module" src=', 'dxt="module" type="load" d-src=' | replace: '<script type="module">', '<script dxt="module" type="load">'  -}}
                         </div>
                       {%- endif -%}
                 

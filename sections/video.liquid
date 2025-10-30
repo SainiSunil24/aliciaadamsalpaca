@@ -46,7 +46,7 @@
   
       <video-media {% if section.settings.autoplay %}autoplay{% endif %} {% if section.settings.mobile_video != blank %}class="hidden sm:block"{% endif %} style="--aspect-ratio: {{ section.settings.video.aspect_ratio }}">
         {{- poster -}}
-        {{- section.settings.video | video_tag: class: 'object-cover', controls: section.settings.show_controls, playsinline: true, muted: section.settings.autoplay, loop: section.settings.autoplay, preload: 'metadata', image_size: '400x' -}}
+        {{- section.settings.video | video_tag: class: 'object-cover lazyvideo', controls: section.settings.show_controls, playsinline: true, loop: section.settings.autoplay, preload: 'none', image_size: '400x' -}}
       </video-media>
     {%- else -%}
       <video-media host="{{ section.settings.external_video_url.type }}" {% if section.settings.autoplay %}autoplay class="pointer-events-none"{% endif %}>

@@ -6,6 +6,7 @@ This file can be re-written at any time.
 {% include 'shogun-content-handler' %}
 <html lang="{{ request.locale.iso_code }}" dir="{% render 'direction' %}">
   <head>
+    {% render 'head-content' %}
     {{ locksmith_initializations }}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0, maximum-scale=5.0">
@@ -79,13 +80,30 @@ This file can be re-written at any time.
     </script>
 
     <script type="module" src="{{ 'vendor.min.js' | asset_url }}"></script>
-    <script type="module" src="{{ 'theme.js' | asset_url }}"></script>
+    <script dxt="module" type="load" d-src="{{ 'theme.js' | asset_url }}"></script>
 
-    <script src="https://kit.fontawesome.com/75d4a5a2e9.js" crossorigin="anonymous"></script>
+    <script type="load" d-src="https://kit.fontawesome.com/75d4a5a2e9.js" crossorigin="anonymous"></script>
 
-    {{ content_for_header }}
-
-    {{- 'theme.css' | asset_url | stylesheet_tag: preload: true -}}
+    
+{%- if request.design_mode or template contains 'cart' or template contains 'checkout' -%}
+  {{ content_for_header }}
+{%- else -%}
+  {% capture content_for_header2 %}{{ content_for_header }}{% endcapture %}
+  {{ content_for_header2 | replace: ' async="async" ', ' type="load" ' | replace: ' defer="defer" ', ' type="load" ' | replace: " src=", " d-src=" | replace: "DOMContentLoaded", "xDOMContentLoaded" | replace: "window.addEventListener('load', asyncLoad, false);", "window.addEventListener('xDOMContentLoaded', asyncLoad, false);" | replace: "addEventListener('load', prefetchAssets);", "addEventListener('xDOMContentLoaded', prefetchAssets);" | replace: "type='text/javascript' async=''", "type='load' " | replace: 'type="module" d-', 'dxt="module" type="load" d-' | replace: 'async dxt="module" type="load"', 'dxt="module"' | replace: '<script type="module">', '<script dxt="module" type="load">' | replace: "type='text/javascript' defer='defer' d-src", "type='load' d-src" | replace: '<script type="load">var Shopify', '<script>var Shopify' | replace: '<script>', '<script type="load">' | replace: 'type="load" d-src="https://shop.app/checkouts/internal/preloads.js', 'type="lload" d-src="https://shop.app/checkouts/internal/preloads.js' | replace: '<script type="load">var', '<script>var' }}
+  <script>
+        var trekkie=[];trekkie.integrations=!0;window.BOOMR={},window.BOOMR.version=true;
+  </script>
+{%- endif -%}
+{% if template contains "index" %}
+    {% render "index-css" %}
+{% elsif template contains "product" %}
+    {% render "product-css" %}
+{% endif %}
+{% if template contains 'index' or template contains "product" %}
+  {{- 'theme.css' | asset_url | stylesheet_tag | replace: 'href' , 'd-href' -}}
+{% else %}
+  {{- 'theme.css' | asset_url | stylesheet_tag -}}
+{% endif %}
     {% render 'kiwiSizing' %}
 
     <style>
@@ -126,7 +144,7 @@ This file can be re-written at any time.
     },
   };
 </script>
-<script async src="https://sparkcdn.io/sparkjs/aliciaadamsalpaca/live"></script>
+<script type="load" d-src="https://sparkcdn.io/sparkjs/aliciaadamsalpaca/live"></script>
 <!-- End of SparkLayer core script-->
       <!-- SparkLayer Sample CSS Code -->
 <style type="text/css">
@@ -230,6 +248,8 @@ This file can be re-written at any time.
 {%- endif -%}
   
   {% render 'shogun-head' %}
+    {% render 'app-block' %}
+    {% render 'custom-css' %}
 </head>
   <body>
     {% include 'shogun-content-handler' %}
@@ -238,7 +258,7 @@ This file can be re-written at any time.
     <link href="{{%20'klevu-theme-breeze_blossom.css'%20|%20asset_url}}" rel="stylesheet">
     {{ content_for_layout }}
     
-    <script>
+    <script type="load">
   window._klvReady = window._klvReady|| [];
 window._klvReady.push(function(){
   var counter = 0;
@@ -269,9 +289,9 @@ window._klvReady.push(function(){
 });
       
 </script>
-<script src="{{ 'klevu-theme-breeze_blossom.js' | asset_url}}" defer></script>
+<script type="load" d-src="{{ 'klevu-theme-breeze_blossom.js' | asset_url}}"></script>
 <script src="{{ 'product-page-script.js' | asset_url }}" defer></script>
-<script src="https://js.klevu.com/klevu-js-v1/customizations/klevu-user-customization-173461894853017704-v2.js"></script>
+<script type="load" d-src="https://js.klevu.com/klevu-js-v1/customizations/klevu-user-customization-173461894853017704-v2.js"></script>
     <style type="text/css">
       body, html {
         width: 100% !important;

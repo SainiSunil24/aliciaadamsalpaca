@@ -557,7 +557,7 @@ Supported variables
       {%- endif -%}
 
       <div class="product-info__block-item" {% if block.type == '@app' and customer and customer.tags contains 'b2b' %}data-block-hide="gift-wrap"{% endif %} data-block-id="{{ block.id }}" data-block-type="{{ block.type | replace: '_', '-' }}" {% unless block.type == '@app' or block.type == 'accordion' %}{{ block.shopify_attributes }}{% endunless %}>
-        {{- block_content -}}
+        {{- block_content | replace: ' src="' , ' src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" data-li="st" d-src="' | replace: ' srcset="' , ' dt="' -}}
       </div> 
 
       {%- if inside_block_group_context and allow_block_group == false -%}

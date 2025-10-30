@@ -1,0 +1,146 @@
+<!-- BEGIN app block: shopify://apps/klevu-ai-search-filter/blocks/global-configuration/3fd783f0-6a26-4856-8c5b-59083a014991 -->
+    <script>
+        if (typeof klevu_lang === "undefined") {
+            var klevu_lang = "en";
+        }
+    </script>
+    <script type="load" d-src="https://js.klevu.com/core/v2/klevu.js"></script>
+
+    <!-- BEGIN app snippet: metadata --><script>
+    
+        {% if template contains 'product' %}
+              var klevu_page_meta = {
+                    pageType: "pdp",
+                    itemName: {{ product.title | json }},
+                    itemUrl: {{ product.url | prepend: shop.url | json }},
+                    itemId: {{ product.selected_or_first_available_variant.id | json }},
+                    itemGroupId: {{ product.id | json }},
+                    itemSalePrice: {{ product.selected_or_first_available_variant.price | money_without_currency | json }},
+                    itemCurrency: {{ shop.currency | json }}
+                };
+        {% endif %}
+        {% if collection %}
+            var klevu_page_meta = {
+                pageType: "category",
+                categoryName: {{ collection.title | json }},
+                categoryUrl: "{{ collection.url | prepend: shop.url }}",
+            };
+
+            var klevu_pageCategory = {{ collection.title | json }};
+            sessionStorage.setItem("klevu_pageCategory", klevu_pageCategory);
+        {% endif %}
+
+        
+
+</script>
+
+<!-- END app snippet -->
+<!-- BEGIN app snippet: init-klevu-settings -->
+
+<script type="load">
+
+    if (typeof klevuSettings === "undefined") {
+        var klevuSettings = {};
+    }
+
+    (() => {
+        let klevuSettingsMerge = function(target, overrides) {
+            switch (true) {
+                case typeof target !== typeof overrides:
+                    return target;
+
+                case Array.isArray(target):
+                    return target.concat(overrides);
+
+                case typeof target === "object":
+                    Object.keys(overrides).forEach(function (overrideKey) {
+                        switch (true) {
+                            case typeof target[overrideKey] === "undefined":
+                            case typeof target[overrideKey] !== typeof overrides[overrideKey]:
+                            case typeof target[overrideKey] !== "object":
+                                target[overrideKey] = overrides[overrideKey];
+                                break;
+
+                            default:
+                                target[overrideKey] = klevuSettingsMerge(target[overrideKey], overrides[overrideKey]);
+                                break;
+                        }
+                    });
+                    return target;
+
+                default:
+                    throw new Error("Invalid target or overrides type");
+            }
+        };
+
+
+
+        let defaultKlevuSettings = {
+            global: {
+                apiKey: "klevu-173037070531417704"
+            },
+            search: {
+                minChars: 0,
+                searchBoxSelector: "input[name=q]"
+            },
+            url: {
+                search: "https://uscs34v2.ksearchnet.com/cs/v2/search",
+                landing: "/search"
+            },
+            powerUp: {}
+        };
+
+        let documentClickPreventSelectors = [];
+        if (document.querySelector('.modal-overlay')) {
+            documentClickPreventSelectors.push('.modal-overlay');
+        }
+        if (document.querySelector('.modal__toggle-open')) {
+            documentClickPreventSelectors.push('.modal__toggle-open');
+        }
+        if (documentClickPreventSelectors.length > 0) {
+            defaultKlevuSettings.search.documentClickPreventSelector = documentClickPreventSelectors.join(',');
+        }
+        klevuSettings = klevuSettingsMerge(defaultKlevuSettings, klevuSettings);
+    })();
+        document.addEventListener('DOMContentLoaded', () => klevu(klevuSettings));
+
+</script><!-- END app snippet -->
+
+        <script type="load" d-src="https://js.klevu.com/theme/default/v2/quick-search-theme.js"></script>
+    {% if collection %}
+        <script type="load" d-src="https://js.klevu.com/theme/default/v2/catnav-theme.js"></script>
+    {% endif %}
+<!-- END app block -->
+<script type="load" d-src="https://cdn.shopify.com/extensions/01998017-f5c1-7f30-b82d-976b48571f05/klevu-search-7/assets/functions.js"></script>
+<link d-href="https://cdn.shopify.com/extensions/01998017-f5c1-7f30-b82d-976b48571f05/klevu-search-7/assets/quick-search.css" rel="stylesheet" type="text/css" media="all">
+
+<!-- BEGIN app block: shopify://apps/littledata-revenue-tracking/blocks/LittledataLayer/45a35ed8-a2b2-46c3-84fa-6f58497c5345 -->
+    <script type="application/javascript">
+      try {
+        window.LittledataLayer = {
+          ...({"betaTester":false,"productListLinksHaveImages":false,"hideBranding":false,"sendNoteAttributes":true,"ecommerce":{"impressions":[]},"version":"v11.0.1","transactionWatcherURL":"https://transactions.littledata.io","referralExclusion":"/(paypal|visa|MasterCard|clicksafe|arcot\\.com|geschuetzteinkaufen|checkout\\.shopify\\.com|checkout\\.rechargeapps\\.com|portal\\.afterpay\\.com|payfort)/","hasCustomPixel":false,"googleAnalytics4":{"disabledRecurring":false,"disabledEvents":[],"doNotTrackReplaceState":false,"productIdentifier":"PRODUCT_ID","uniqueIdentifierForOrders":"orderName","ordersFilteredBySourceName":[],"cookieUpdate":false,"googleSignals":false,"extraLinkerDomains":[],"usePageTypeForListName":false,"measurementId":"G-2ZM4RLPMRQ","respectUserTrackingConsent":false,"attributionBoost":true,"recurringAttributionBoost":true},"facebook":{"pixelId":"315339874080816","disabledRecurring":false,"doNotTrackReplaceState":false,"productIdentifier":"PRODUCT_ID","uniqueIdentifierForOrders":"orderId","ordersFilteredBySourceName":[],"respectUserTrackingConsent":false},"klaviyo":{"enabled":true},"googleAds":{"disabledRecurring":false,"disabledEvents":[],"doNotTrackReplaceState":false,"productIdentifier":"PRODUCT_ID","uniqueIdentifierForOrders":"orderName","ordersFilteredBySourceName":[],"conversionTag":"AW-10969292697","respectUserTrackingConsent":false}}),
+          country: "IN",
+          language: "en",
+          market: {
+            id: 10652254323,
+            handle: "asia"
+          }
+        }
+      } catch {}
+      console.log(`%cThis store uses Littledata 🚀 to automate its Google Analytics, Facebook, Google Ads setup and make better, data-driven decisions. Learn more at https://apps.shopify.com/littledata`,'color: #088f87;',);
+    </script>
+    
+        <script type="load" d-src="https://cdn.shopify.com/extensions/019a05d0-598e-7bca-8034-f5109d008ce8/littledata-shopify-tracker-106/assets/colibrius-g.js"></script>
+        <script type="load" d-src="https://cdn.shopify.com/extensions/019a05d0-598e-7bca-8034-f5109d008ce8/littledata-shopify-tracker-106/assets/colibrius-aw.js"></script>
+        <script type="load" d-src="https://cdn.shopify.com/extensions/019a05d0-598e-7bca-8034-f5109d008ce8/littledata-shopify-tracker-106/assets/colibrius-f.js"></script>
+        <script type="load" d-src="https://cdn.shopify.com/extensions/019a05d0-598e-7bca-8034-f5109d008ce8/littledata-shopify-tracker-106/assets/colibrius-ld.js"></script>
+
+<!-- END app block -->
+
+<!-- BEGIN app block: shopify://apps/gorgias-live-chat-helpdesk/blocks/gorgias/a66db725-7b96-4e3f-916e-6c8e6f87aaaa -->
+<script  data-gorgias-loader-chat type="load" d-src="https://config.gorgias.chat/bundle-loader/shopify/alicia-adams-alpaca.myshopify.com"></script>
+<script  data-gorgias-loader-convert  type="load" d-src="https://assets.9gtb.com/loader.js"></script>
+<script  data-gorgias-loader-mailto-replace  type="load" d-src="https://config.gorgias.help/api/contact-forms/replace-mailto-script.js?shopName=alicia-adams-alpaca"></script>
+
+
+<!-- END app block -->
